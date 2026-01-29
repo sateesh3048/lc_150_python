@@ -1,0 +1,1 @@
+from comparision_module import compare, compare_list
